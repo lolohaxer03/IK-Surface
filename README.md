@@ -32,3 +32,5 @@ In the first field, enter the name for the new bone(s); for the automatic functi
 If you select `Ninguna` (None), a single bone will be created.
 
 Finally, `Padre` (Parent) refers to the original bone to which the new bone(s) will be parented.
+
+<img width="854" height="638" alt="Timeline_1" src="https://github.com/user-attachments/assets/1ed4489c-c7bb-42fa-aec6-57f85e0f3c61" />
